@@ -574,7 +574,7 @@ set -g mode-keys vi
 # Prefix Key Configuration
 ################################################################################
 unbind C-b
-set -g prefix 'C-a'
+set -g prefix 'C-s'
 
 ################################################################################
 # Copy Mode Configuration
@@ -603,6 +603,7 @@ bind -T copy-mode-vi = send-keys -X search-reverse
 ################################################################################
 bind -n M-p previous-window
 bind -n M-n next-window
+bind -n M-o new-window
 
 ################################################################################
 # Pane Navigation
@@ -611,6 +612,7 @@ bind -n M-h select-pane -L
 bind -n M-j select-pane -D
 bind -n M-k select-pane -U
 bind -n M-l select-pane -R
+bind -n M-f resize-pane -Z
 
 ################################################################################
 # Pane Splitting (maintains current path)
