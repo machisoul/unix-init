@@ -280,7 +280,7 @@ install_oh_my_zsh() {
     print_step "Installing Oh My Zsh..."
     
     print_info "Downloading and installing Oh My Zsh..."
-    sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+    sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)" --unattended
     
     print_success "Oh My Zsh installation completed"
 }
